@@ -1,0 +1,26 @@
+a {
+		text-decoration: none; /* Removes the default underline */
+		background-color: green;
+		color: white;
+		padding: 0.5rem 1rem;
+		border-radius: 0.5rem;
+		border: 2px solid yellow;
+		border-color: yellow;
+		align-items:center;
+}	
+
+body {
+	background-color: orange;
+	font-family: arial;
+}
+
+header {
+	
+	height: 120px;
+	border: 8px solid yellow;
+	align-items: center;
+}
+
+div {
+	column-count: 4;
+}
